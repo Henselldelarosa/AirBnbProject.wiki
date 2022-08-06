@@ -51,8 +51,9 @@ Returns the information about the current user that is logged in.
 
 * Require Authentication: true
 * Request
-  * Method: ?
-  * URL: ?
+  * Method: GET
+  * URL: /users/id
+
   * Body: none
 
 * Successful Response
@@ -78,8 +79,8 @@ information.
 
 * Require Authentication: false
 * Request
-  * Method: ?
-  * URL: ?
+  * Method: POST
+  * URL: /LOGIN
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -145,8 +146,9 @@ user's information.
 
 * Require Authentication: false
 * Request
-  * Method: ?
-  * URL: ?
+  * Method: POST
+  * URL: /users
+
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -1432,4 +1434,6 @@ Return spots filtered by query parameters.
         "maxPrice": "Minimum price must be greater than or equal to 0"
       }
     }
+
+[AirbnbProject - Copy (2).pdf](https://github.com/Henselldelarosa/AirBnbProject/files/9275710/AirbnbProject.-.Copy.2.pdf)
     ```
