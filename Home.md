@@ -501,7 +501,7 @@ Updates and returns an existing spot.
 * Require Authentication: true
 * Require proper authorization: Spot must belong to the current user
 * Request
-  * Method: PUTS
+  * Method: PUT
   * URL: api/spots
   * Headers:
     * Content-Type: application/json
@@ -590,7 +590,7 @@ Deletes an existing spot.
 * Require proper authorization: Spot must belong to the current user
 * Request
   * Method: DELETE
-  * URL: api/spots
+  * URL: api/spots/:id
   * Body: none
 
 * Successful Response
@@ -822,7 +822,7 @@ Create and return a new image for a review specified by id.
 * Require proper authorization: Review must belong to the current user
 * Request
   * Method: POST
-  * URL: api/images/reviews
+  * URL: api/reviews/images
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -881,7 +881,7 @@ Update and return an existing review.
 * Require Authentication: true
 * Require proper authorization: Review must belong to the current user
 * Request
-  * Method: PUTS
+  * Method: PUT
   * URL: api/reviews
   * Headers:
     * Content-Type: application/json
@@ -950,7 +950,7 @@ Delete an existing review.
 * Require proper authorization: Review must belong to the current user
 * Request
   * Method: DELETE
-  * URL: api/reviews
+  * URL: api/reviews/:id
   * Body: none
 
 * Successful Response
@@ -1033,7 +1033,7 @@ Return all the bookings for a spot specified by id.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: api/bookings/id
+  * URL: api/bookings/:id
   * Body: none
 
 * Successful Response: If you ARE NOT the owner of the spot.
@@ -1183,7 +1183,7 @@ Update and return an existing booking.
 * Require Authentication: true
 * Require proper authorization: Booking must belong to the current user
 * Request
-  * Method: PUTS
+  * Method: PUT
   * URL: api/bookings
   * Headers:
     * Content-Type: application/json
@@ -1282,7 +1282,7 @@ Delete an existing booking.
   Spot must belong to the current user
 * Request
   * Method: DELETE
-  * URL: api/bookings
+  * URL: api/bookings/:id
   * Body: none
 
 * Successful Response
@@ -1334,7 +1334,7 @@ Delete an existing image.
 * Require proper authorization: Image must belong to the current user
 * Request
   * Method: DELETE
-  * URL: api/images
+  * URL: api/images/:id
   * Body: none
 
 * Successful Response
