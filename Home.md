@@ -51,7 +51,7 @@ Returns the information about the current user that is logged in.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: api/users
+  * URL: api/user
 
   * Body: none
 
@@ -79,7 +79,7 @@ information.
 * Require Authentication: false
 * Request
   * Method: POST
-  * URL: api/users
+  * URL: api/user
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -627,7 +627,7 @@ Returns all the reviews written by the current user.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: api/users/reviews
+  * URL: api/user/reviews
   * Body: none
 
 * Successful Response
@@ -987,7 +987,7 @@ Return all the bookings that the current user has made.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: api/users/bookings
+  * URL: api/user/bookings
   * Body: none
 
 * Successful Response
