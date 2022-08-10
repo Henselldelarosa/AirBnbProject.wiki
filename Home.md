@@ -2,8 +2,7 @@
 
 ## Database Schema Design
 
-`<insert database schema design here>`
-
+<img width="774" alt="databaseSchema" src="https://user-images.githubusercontent.com/97318548/184034985-822789b6-ead0-4c69-879b-af6a4a359ac5.png">
 ## API Documentation
 
 ## USER AUTHENTICATION/AUTHORIZATION
