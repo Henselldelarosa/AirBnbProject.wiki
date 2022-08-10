@@ -52,7 +52,7 @@ Returns the information about the current user that is logged in.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /users/id
+  * URL: api/user
 
   * Body: none
 
@@ -80,7 +80,7 @@ information.
 * Require Authentication: false
 * Request
   * Method: POST
-  * URL: /LOGIN
+  * URL: api/login
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -147,7 +147,7 @@ user's information.
 * Require Authentication: false
 * Request
   * Method: POST
-  * URL: /users
+  * URL: api/users/new
 
   * Headers:
     * Content-Type: application/json
@@ -239,8 +239,8 @@ Returns all the spots.
 
 * Require Authentication: false
 * Request
-  * Method: ?
-  * URL: ?
+  * Method: GET
+  * URL: api/spots
   * Body: none
 
 * Successful Response
@@ -279,8 +279,8 @@ Returns all the spots owned (created) by the current user.
 
 * Require Authentication: true
 * Request
-  * Method: ?
-  * URL: ?
+  * Method: GET
+  * URL: api/spots/:userid
   * Body: none
 
 * Successful Response
@@ -319,8 +319,8 @@ Returns the details of a spot specified by its id.
 
 * Require Authentication: false
 * Request
-  * Method: ?
-  * URL: ?
+  * Method: GET
+  * URL: api/spots/:id
   * Body: none
 
 * Successful Response
