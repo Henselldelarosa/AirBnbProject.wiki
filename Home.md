@@ -455,7 +455,7 @@ Create and return a new image for a spot specified by id.
 * Require proper authorization: Spot must belong to the current user
 * Request
   * Method: POST
-  * URL: api/images
+  * URL: api/images/:id
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -501,7 +501,7 @@ Updates and returns an existing spot.
 * Require proper authorization: Spot must belong to the current user
 * Request
   * Method: PUT
-  * URL: api/spots
+  * URL: api/spots:id
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -740,7 +740,7 @@ Create and return a new review for a spot specified by id.
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: api/reviews
+  * URL: api/spots/:id/reviews/:id
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -821,7 +821,7 @@ Create and return a new image for a review specified by id.
 * Require proper authorization: Review must belong to the current user
 * Request
   * Method: POST
-  * URL: api/reviews/images
+  * URL: api/reviews/:id/images
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -881,7 +881,7 @@ Update and return an existing review.
 * Require proper authorization: Review must belong to the current user
 * Request
   * Method: PUT
-  * URL: api/reviews
+  * URL: api/reviews/:id
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -1183,7 +1183,7 @@ Update and return an existing booking.
 * Require proper authorization: Booking must belong to the current user
 * Request
   * Method: PUT
-  * URL: api/bookings
+  * URL: api/bookings/:id
   * Headers:
     * Content-Type: application/json
   * Body:
