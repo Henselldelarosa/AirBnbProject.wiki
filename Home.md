@@ -79,7 +79,7 @@ information.
 * Require Authentication: false
 * Request
   * Method: POST
-  * URL: api/user
+  * URL: api/users
   * Headers:
     * Content-Type: application/json
   * Body:
